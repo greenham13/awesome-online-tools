@@ -1907,6 +1907,14 @@
     "url": "https://stripe-fee-calculator-six.vercel.app/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Compare two GrimKeep attacks, check damage against enemy health and see which dice to keep for a reroll.",
+    "featured": false,
+    "name": "GrimKeep Calculator",
+    "pricing": "Free",
+    "url": "https://grimkeepcalculator.com/"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
